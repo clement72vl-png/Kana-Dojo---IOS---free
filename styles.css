@@ -716,3 +716,7 @@ html, body { touch-action: manipulation; }
 
 /* 6.9 : « Je ne peux pas écouter » : discret, sous le bouton Réécouter. */
 .cant-listen { display: block; margin: 6px auto 0; background: none; border: none; color: var(--muted); font: inherit; font-weight: 800; font-size: 15px; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
+
+/* 6.12 : questions restantes et étape de la séance. */
+.session-head .remaining { color: var(--muted); font-weight: 800; font-size: 15px; white-space: nowrap; }
+.session-caption { color: var(--muted); font-size: 13px; font-weight: 700; padding: 0 16px 4px 62px; }
