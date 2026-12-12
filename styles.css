@@ -713,3 +713,6 @@ html, body { touch-action: manipulation; }
 /* 3.14 (revue C3) : repère visible au clavier, invisible au doigt. */
 [role="button"]:focus { outline: none; }
 [role="button"]:focus-visible, button:focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; }
+
+/* 6.9 : « Je ne peux pas écouter » : discret, sous le bouton Réécouter. */
+.cant-listen { display: block; margin: 6px auto 0; background: none; border: none; color: var(--muted); font: inherit; font-weight: 800; font-size: 15px; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
