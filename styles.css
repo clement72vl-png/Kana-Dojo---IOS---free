@@ -720,3 +720,6 @@ html, body { touch-action: manipulation; }
 /* 6.12 : questions restantes et étape de la séance. */
 .session-head .remaining { color: var(--muted); font-weight: 800; font-size: 15px; white-space: nowrap; }
 .session-caption { color: var(--muted); font-size: 13px; font-weight: 700; padding: 0 16px 4px 62px; }
+
+/* 6.13 : « Mes erreurs » occupe toute la dernière ligne du menu. */
+.mgrid.more .mtile.wide { grid-column: 1 / -1; }
